@@ -115,5 +115,5 @@ pytest --cov=src --cov-report=term-missing
 - **Docker** — containerization
 
 ## License
-MIT
 
+MIT
